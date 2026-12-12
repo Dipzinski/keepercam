@@ -1,0 +1,16 @@
+# Footage and session notes stay private
+data/
+*.mp4
+*.mov
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
