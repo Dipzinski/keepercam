@@ -3,7 +3,13 @@ name = "keepercam"
 version = "0.0.1"
 description = "Goalkeeper film analysis from a camera behind the goal"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "opencv-python>=5.1.0.95",
+    "rfdetr>=1.13.2",
+    "rtmlib>=0.0.16",
+    "supervision>=0.33.3",
+    "trackers>=2.7.1",
+]
 
 [dependency-groups]
 dev = ["pytest>=9", "ruff>=0.17"]
