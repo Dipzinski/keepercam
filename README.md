@@ -4,7 +4,9 @@
 
 Put a camera behind your goal and get a clip and a breakdown of every shot you faced.
 
-**Status: early.** The shot label format and its checks work. Detection and tracking come next, and there are no results yet.
+![KeeperCam following the keeper and the ball through a save](docs/overlay.gif)
+
+**Status: early.** On a clip of one shot, it follows the keeper, reads their pose and traces the ball in play. This clip was filmed from in front of the goal. Behind-the-goal footage comes next, and nothing has been scored against hand labels yet.
 
 ## Problem
 I'm a goalkeeper. Reviewing my own film means scrubbing through a full game to find a few shots, then guessing at things like how fast I reacted. I want that done for me from one fixed camera.
@@ -24,7 +26,7 @@ flowchart LR
 
 ## Roadmap
 - [x] Shot label format, checked on every push
-- [ ] Overlay video: keeper box, track, and skeleton from pretrained models
+- [x] Overlay video: keeper box, track, and skeleton from pretrained models
 - [ ] Fine-tuned detector, compared with the pretrained one
 - [ ] Reaction time, dive direction, and shot placement for each shot
 - [ ] Shot detection: hand-written rules vs. a trained model
@@ -46,6 +48,14 @@ uv sync
 uv run python -m keepercam.labels   # check the shot labels and count them
 uv run pytest
 ```
+
+To draw the overlay on your own clip, give it the four inside corners of the goal in pixels, clockwise from the top left. The camera has to stay still, and the clip should show one shot.
+
+```bash
+uv run python -m keepercam.overlay clip.mp4 --goal 1324,373 1872,353 1868,540 1322,530
+```
+
+The video is saved in `data/overlays/`. The first run downloads the model weights.
 
 ## How AI was used
 Claude wrote the initial setup: packaging, CI, the label checker and its tests, and the first draft of these docs. For the vision pipeline I'm writing the code myself and using AI as a tutor.

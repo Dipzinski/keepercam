@@ -1,10 +1,10 @@
 # Data card
 
 ## Footage
-I film my own games and training from a fixed camera behind my goal.
+I film my own games and training from a fixed camera. The plan is to film from behind my goal, but everything so far is from a tripod in front of it.
 
 - 60 fps, so one frame is 16.7 ms. Reaction time can't be measured finer than that.
-- Centered behind the goal with all four corners in frame. The goal is 7.32 × 2.44 m, which gives real-world scale.
+- All four corners of the goal are in frame. The goal is 7.32 × 2.44 m, which gives real-world scale.
 - GoPro footage uses the Linear lens mode to avoid fisheye distortion.
 
 ## Shot labels
@@ -21,8 +21,8 @@ I film my own games and training from a fixed camera behind my goal.
 Left and right are the keeper's own.
 
 ## Privacy
-- Raw video, frames, venues, and names are never committed. Only session IDs and labels are.
-- Published clips blur everyone who hasn't agreed to appear.
+- Recordings and names are never committed. Only session IDs, labels, and the short clip in the README are.
+- The README clip isn't blurred.
 - No footage of minors.
 
 ## Known limits
