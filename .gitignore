@@ -1,5 +1,6 @@
 # Footage and session notes stay private
 data/
+web/media/
 *.mp4
 *.mov
 

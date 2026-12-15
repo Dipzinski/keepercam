@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KeeperCam: goalkeeper film, broken down</title>
+  <meta name="description" content="Put a camera behind your goal and get a clip and a breakdown of every shot you faced.">
+  <meta name="theme-color" content="#0c100f">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="./">
+      <svg class="goal-mark" width="36" height="14" viewBox="0 0 36 14" aria-hidden="true">
+        <path d="M1 14V1h34v13" />
+        <circle cx="26" cy="6" r="2.5" />
+      </svg>
+      KeeperCam
+    </a>
+    <a href="https://github.com/Dipzinski/keepercam">Code on GitHub</a>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Goalkeeper film analysis</p>
+      <h1>Put a camera behind your goal and get a clip and a breakdown of every shot you faced.</h1>
+      <p class="status">
+        <strong>Early days.</strong> Today it follows the keeper, reads their body position
+        and traces the ball on a clip of one shot. Footage from behind the goal comes next.
+      </p>
+    </section>
+
+    <figure class="film">
+      <video src="media/save-04.mp4" poster="media/save-04.jpg" autoplay muted loop playsinline controls
+        aria-label="A goalkeeper dives for a shot. A box and skeleton follow the keeper, and a yellow line traces the ball."></video>
+      <figcaption>
+        <span class="key" style="--color: #ffffff">Keeper</span>
+        <span class="key" style="--color: #a351fb">Body position</span>
+        <span class="key" style="--color: var(--ball)">Ball</span>
+        <span>A save from one of my training sessions, filmed from in front of the goal.</span>
+      </figcaption>
+    </figure>
+  </main>
+
+  <footer class="bar">
+    <p>A project by Kyle Dipzinski, a goalkeeper studying AI at Illinois Tech.</p>
+  </footer>
+</body>
+</html>
