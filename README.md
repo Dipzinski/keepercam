@@ -85,8 +85,5 @@ To run the tests, use `uv run pytest`.
 - [ ] Shot detection: hand-written rules vs. a trained model
 - [ ] Live demo
 
-## How AI was used
-Claude wrote the initial setup: packaging, CI, the label checker and its tests, and the first draft of these docs. For the vision pipeline I'm writing the code myself and using AI as a tutor.
-
 ## License
 Copyright 2026 Kyle Dipzinski. No license yet, so all rights are reserved.
